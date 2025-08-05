@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "796678569400",
+    "project_id": "flutter-notifications-6e50a",
+    "storage_bucket": "flutter-notifications-6e50a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:796678569400:android:7e134a2ae23dc23396e34d",
+        "android_client_info": {
+          "package_name": "com.gabrielcervantes.push_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHDU-ulzu4G53p0qCIBPNULTq_t6Ye9fE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
